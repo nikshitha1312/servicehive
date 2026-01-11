@@ -1,0 +1,23 @@
+# AutoStream Agent Dependencies
+# Python 3.9+ required
+
+# LangChain ecosystem
+langchain>=0.1.0
+langchain-core>=0.1.0
+langgraph>=0.0.20
+langchain-google-genai>=1.0.0
+
+# Google Generative AI
+google-generativeai>=0.3.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Optional: For OpenAI support (if using GPT-4o-mini)
+# openai>=1.0.0
+# langchain-openai>=0.0.5
+
+# Optional: For Anthropic support (if using Claude)
+# anthropic>=0.7.0
+# langchain-anthropic>=0.1.0

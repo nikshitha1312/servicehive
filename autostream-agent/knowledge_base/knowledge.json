@@ -1,0 +1,55 @@
+{
+  "company": {
+    "name": "AutoStream",
+    "description": "A SaaS product that provides automated video editing tools for content creators."
+  },
+  "pricing": {
+    "basic_plan": {
+      "name": "Basic Plan",
+      "price": "$29/month",
+      "features": [
+        "10 videos/month",
+        "720p resolution"
+      ]
+    },
+    "pro_plan": {
+      "name": "Pro Plan",
+      "price": "$79/month",
+      "features": [
+        "Unlimited videos",
+        "4K resolution",
+        "AI captions"
+      ]
+    }
+  },
+  "policies": {
+    "refund_policy": "No refunds after 7 days",
+    "support": "24/7 support available only on Pro plan"
+  },
+  "faq": [
+    {
+      "question": "What is AutoStream?",
+      "answer": "AutoStream is an AI-powered SaaS platform that provides automated video editing tools for content creators. It helps streamline your video production workflow with features like automatic editing, AI captions, and more."
+    },
+    {
+      "question": "What plans are available?",
+      "answer": "We offer two plans: Basic Plan at $29/month (10 videos/month, 720p resolution) and Pro Plan at $79/month (unlimited videos, 4K resolution, AI captions)."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Refunds are available within the first 7 days of purchase. No refunds are provided after 7 days."
+    },
+    {
+      "question": "Is support available 24/7?",
+      "answer": "24/7 support is available exclusively for Pro plan subscribers. Basic plan users have access to standard business hours support."
+    },
+    {
+      "question": "What platforms do you support?",
+      "answer": "AutoStream works great for content creators on YouTube, Instagram, TikTok, and other major social media platforms."
+    },
+    {
+      "question": "What is the difference between Basic and Pro plans?",
+      "answer": "The Basic Plan ($29/month) includes 10 videos per month at 720p resolution. The Pro Plan ($79/month) offers unlimited videos, 4K resolution, AI captions, and 24/7 support."
+    }
+  ]
+}
